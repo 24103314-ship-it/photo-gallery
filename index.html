@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thư viện ảnh tương tác</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="image">Di chuột qua hình ảnh bên dưới để hiển thị tại đây.</div>
+
+  <div class="gallery">
+    <img
+      class="preview"
+      src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+      alt="Thung lũng núi lúc hoàng hôn"
+      tabindex="0"
+      onmouseover="upDate(this)"
+      onfocus="upDate(this)"
+      onmouseout="unDo()"
+      onblur="unDo()"
+    />
+    <img
+      class="preview"
+      src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+      alt="Ngôi nhà bên hồ và rừng thông"
+      tabindex="0"
+      onmouseover="upDate(this)"
+      onfocus="upDate(this)"
+      onmouseout="unDo()"
+      onblur="unDo()"
+    />
+    <img
+      class="preview"
+      src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+      alt="Bãi biển xanh và sóng nhẹ"
+      tabindex="0"
+      onmouseover="upDate(this)"
+      onfocus="upDate(this)"
+      onmouseout="unDo()"
+      onblur="unDo()"
+    />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
